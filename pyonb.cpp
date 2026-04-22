@@ -33,6 +33,8 @@ PYBIND11_MODULE(PYTHON_MODULE_NAME, m)
     .def("get_samples",  &C::getSamples )
     .def("set_ag_request", &C::setAGRequest)
 
+    .def("fetch_device", &C::fetchDevice)
+
     .def("invoke_str", &C::invokeStr,
         py::arg("dev"), py::arg("param"),
         py::arg("value") = "");
